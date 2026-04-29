@@ -1,1 +1,0 @@
-{"version":3,"file":"send-notification-response.dto.js","sourceRoot":"","sources":["../../../../../../src/application/features/notifications/send-notification/dtos/send-notification-response.dto.ts"],"names":[],"mappings":";;;;AAAA,MAAa,2BAA2B;IAC7B,UAAU,CAAS;IAE5B,YAAY,UAAkB;QAC5B,IAAI,CAAC,UAAU,GAAG,UAAU,CAAC;IAC/B,CAAC;;;;CACF;AAND,kEAMC"}
