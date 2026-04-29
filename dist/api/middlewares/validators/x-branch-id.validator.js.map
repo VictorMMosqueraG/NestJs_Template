@@ -1,0 +1,1 @@
+{"version":3,"file":"x-branch-id.validator.js","sourceRoot":"","sources":["../../../../src/api/middlewares/validators/x-branch-id.validator.ts"],"names":[],"mappings":";;;AAEA,MAAa,kBAAkB;IAC7B,MAAM,CAAC,MAAM,CAAC,GAAY,EAAE,GAAa;QACvC,MAAM,QAAQ,GAAG,GAAG,CAAC,OAAO,CAAC,aAAa,CAAuB,CAAC;QAElE,GAAG,CAAC,MAAM,CAAC,aAAa,CAAC,GAAG,QAAQ,IAAI,IAAI,CAAC;IAC/C,CAAC;CACF;AAND,gDAMC"}
